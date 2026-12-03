@@ -78,51 +78,67 @@
 
     <div class="side-panel-wrapper" id="sidePanelWrapper">
       <div class="side-panel">
-        <div class="controls-row">
-          <button id="startBtn" class="game-btn primary">Begin Game</button>
-          <button id="pauseBtn" class="game-btn" disabled>Pause</button>
-          <button id="highScoresBtn" class="game-btn">High Scores</button>
-          <button id="aboutBtn" class="game-btn">About...</button>
-          <button id="helpBtn" class="game-btn">Help...</button>
-        </div>
-        <div class="controls-row">
-          <button id="soundBtn" class="game-btn">Sound Effects: ON</button>
-          <button id="musicBtn" class="game-btn">Music: ON</button>
-          <div class="settings-section">
-            <label for="displaySelect">Display:</label>
-            <div class="select-wrap">
-              <select id="displaySelect">
-                <option value="window">Desktop</option>
-                <option value="mobile">Mobile</option>
-              </select>
+        <div class="side-panel-scroll">
+          <div class="controls-row">
+            <button id="startBtn" class="game-btn primary">Begin Game</button>
+            <button id="pauseBtn" class="game-btn" disabled>Pause</button>
+            <button id="highScoresBtn" class="game-btn">High Scores...</button>
+          </div>
+          <div class="controls-row">
+            <button
+              id="soundBtn"
+              class="game-btn menu-toggle"
+              aria-pressed="true"
+            >
+              <span class="menu-check">✓</span><span>Sound Effects</span>
+              <span class="menu-state" id="soundState">On</span>
+            </button>
+            <button
+              id="musicBtn"
+              class="game-btn menu-toggle"
+              aria-pressed="true"
+            >
+              <span class="menu-check">✓</span><span>Music</span>
+              <span class="menu-state" id="musicState">On</span>
+            </button>
+            <div class="settings-section">
+              <label for="displaySelect">Display:</label>
+              <div class="select-wrap">
+                <select id="displaySelect">
+                  <option value="window">Desktop</option>
+                  <option value="mobile">Mobile</option>
+                </select>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="controls-row">
-          <div class="controls-help">
-            <span>Controls:</span>
-            <table>
-              <tr>
-                <td><kbd>←</kbd> / <kbd>J</kbd></td>
-                <td>Move Left</td>
-              </tr>
-              <tr>
-                <td><kbd>→</kbd> / <kbd>L</kbd></td>
-                <td>Move Right</td>
-              </tr>
-              <tr>
-                <td><kbd>↑</kbd> / <kbd>K</kbd></td>
-                <td>Rotate</td>
-              </tr>
-              <tr>
-                <td><kbd>↓</kbd> / <kbd>Space</kbd></td>
-                <td>Drop</td>
-              </tr>
-              <tr>
-                <td><kbd>P</kbd></td>
-                <td>Pause</td>
-              </tr>
-            </table>
+          <div class="controls-row">
+            <button id="aboutBtn" class="game-btn">About...</button>
+            <button id="helpBtn" class="game-btn">Help...</button>
+            <div class="controls-help">
+              <span>Controls:</span>
+              <table>
+                <tr>
+                  <td><kbd>←</kbd> / <kbd>J</kbd></td>
+                  <td>Move Left</td>
+                </tr>
+                <tr>
+                  <td><kbd>→</kbd> / <kbd>L</kbd></td>
+                  <td>Move Right</td>
+                </tr>
+                <tr>
+                  <td><kbd>↑</kbd> / <kbd>K</kbd></td>
+                  <td>Rotate</td>
+                </tr>
+                <tr>
+                  <td><kbd>↓</kbd> / <kbd>Space</kbd></td>
+                  <td>Drop</td>
+                </tr>
+                <tr>
+                  <td><kbd>P</kbd></td>
+                  <td>Pause</td>
+                </tr>
+              </table>
+            </div>
           </div>
         </div>
 
